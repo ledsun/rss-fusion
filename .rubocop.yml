@@ -3,7 +3,7 @@ plugins:
 
 AllCops:
   NewCops: disable
-  TargetRubyVersion: 4.0
+  TargetRubyVersion: 4.1
   CacheRootDirectory: .rubocop_cache
 
 Metrics/MethodLength:
